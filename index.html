@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Jawad Ali 💌</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="hearts"></div>
+
+  <section class="container landing">
+    <h1>Hey Jawad Ali 💌</h1>
+    <p>I made something for you. Can you open it?</p>
+    <button class="btn-open" onclick="scrollToSection('letter')">Open</button>
+  </section>
+
+  <section id="letter" class="container">
+    <h2>To Jawad</h2>
+    <div class="card">
+      <p>Hi Jawad,</p>
+      <p>It's really hard for me to say this face to face, so I wrote it here.</p>
+      <p>You're my best friend, and somewhere along the way you became so much more to me. I love the way you make me laugh, the way you get me, and all our little memories together.</p>
+      <p>I like you. More than friends. A lot.</p>
+      <p>No pressure at all. Whatever you feel, I value you and our friendship the most ❤️</p>
+      <p>- From me</p>
+    </div>
+  </section>
+
+  <section id="ask" class="container">
+    <h2>So... Jawad?</h2>
+    <p>Will you be mine?</p>
+    <div class="buttons">
+      <button class="yes" onclick="showResponse('yes')">Yes</button>
+      <button class="no" id="noBtn" onmouseover="moveNo()">No</button>
+    </div>
+    <p id="response"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
